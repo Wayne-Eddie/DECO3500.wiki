@@ -1,4 +1,4 @@
-#Week 6: 
+###Week 6: 
 We conducted an interview last week and shared feedback on Miro and we will briefly wrap up last week. As for this week, we will brainstorm and assign tasks; designers start to think about and do the mockup and coders will try to find programming.
 
 #Week 7:
