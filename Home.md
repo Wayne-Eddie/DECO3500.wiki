@@ -48,7 +48,7 @@ The coder will be responsible for the following tasks:
 * Strength: Coding, Management.
 * Skills: Python, Java, SQL, HTML, CSS, PHP, JavaScript, AutoCAD, SolidWorks, Assembly language, PMP certification.
 
-### Documentor
+## Documentor
 The documentor will be responsible for the following tasks:
 * Research in collaboration with designers in relation to the project
 * Taking summary of meeting notes
