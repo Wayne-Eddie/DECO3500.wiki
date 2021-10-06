@@ -7,12 +7,12 @@ We conducted an interview last week and shared feedback on Miro and we will brie
 In week 7,  the programming part continues, and the product project will be materialized via a mock-up. Simultaneously, simple user testing will be conducted to ensure that there is enough positive feedback on the product development and thus make changes and any improvements where necessary. Coders will also try to write down some functions for the project.
 
 ### Week 8:
-Similar to week 7, the product project will continue to proceed. This week, product testing will be repeated to ensure that the product and programming are functioning correctly. The designers will plan the product in more depth and draw a mockup to decorate the project. 
-
-### Week 9:
 The group did a presentation in the class and got some feedback.
 * How is the project to socialize with?
 * Why do people go to the museum to play with the project?
+
+### Week 9:
+
 
 
 ### Mid-break:
