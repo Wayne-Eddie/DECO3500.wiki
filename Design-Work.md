@@ -9,6 +9,8 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 
 Based on the first and second steps, also after user testing, we decided to add more effects to our project. For example, we find different audio (dinosaur calls and prompts to answer questions). 
 
+[dinosaur call](https://user-images.githubusercontent.com/90500528/137240248-155329bb-cc1d-4d20-a45a-42bbda6dcb27.mp4)
+
 # Mockup
 * https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2
 * youtube link
