@@ -11,6 +11,9 @@ Based on the first and second steps, also after user testing, we decided to add 
 
 [dinosaur call](https://user-images.githubusercontent.com/90500528/137240248-155329bb-cc1d-4d20-a45a-42bbda6dcb27.mp4)
 
+[Sound Error]( https://user-images.githubusercontent.com/90500528/137241523-21319e71-2073-4e49-9fdf-0a4383d2f460.mp4)
+
+
 # Mockup
 * https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2
 * youtube link
