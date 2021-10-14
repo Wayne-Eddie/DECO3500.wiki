@@ -15,7 +15,7 @@ Based on the first and second steps, also after user testing, we decided to add 
 
 [Sound Right]( https://user-images.githubusercontent.com/90500528/137241634-dd44dc3e-ffbd-48a7-b647-40bb09c24574.mp4)
 # Mockup
-* https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2
+* [Prototype in Figma](https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2)
 * youtube link
 # More Details
-https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz
+You can find more project details in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
