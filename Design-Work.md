@@ -5,6 +5,9 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 <img width="372" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
 
 ## Second Step (Wendy)
+
+More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf)
+
 ## Final Idea (Kelli)
 
 Based on the first and second steps, also after user testing, we decided to add more effects to our project. For example, we find different audio (dinosaur calls and prompts to answer questions). 
