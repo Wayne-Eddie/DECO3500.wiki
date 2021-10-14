@@ -1,5 +1,6 @@
 # Prototype
 ## First Step (Jessie)
+The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur.
 ## Second Step (Wendy)
 ## Final Idea (Kelli)
 # Mockup
