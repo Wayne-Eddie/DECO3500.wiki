@@ -15,6 +15,9 @@ Based on the first and second steps, also after user testing, we decided to add 
 * [Sound Error]( https://user-images.githubusercontent.com/90500528/137241523-21319e71-2073-4e49-9fdf-0a4383d2f460.mp4)
 * [Sound Right]( https://user-images.githubusercontent.com/90500528/137241634-dd44dc3e-ffbd-48a7-b647-40bb09c24574.mp4)
 
+Items require at least two people to participate, when two people have answered correctly at the same time, they can proceed to the next question, otherwise, it will remain on one page until both of them answer the correct answer.
+
+
 There is the prototype in [Figma](https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2)
 
 
