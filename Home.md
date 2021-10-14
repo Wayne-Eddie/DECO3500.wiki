@@ -20,7 +20,7 @@ Jiaxin Li (Jessie)，Shuying Wang (Wendy) and Zhanmei Zhao (Kelli)
 ## Coder
 Fanju Meng (Eddie), Zhaowei Zhang (Iris)
 
-## Documentor
+## Storyboard painter
 
 Hyeun Tay Song (Harry)
 
