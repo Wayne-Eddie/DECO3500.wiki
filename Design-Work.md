@@ -1,4 +1,6 @@
 # Prototype
+Prototype created by Jessie, Wendy and Kelli
+
 **_focus on:_**
 
 **_Conference poster & Promotional Material: link to this up front so we see it first;_**
