@@ -6,16 +6,18 @@ _This page including tasks completed or to be completed each week._
 * Coders find programming
 
 ### Week 7
-Determine the purpose of the Lilypad: after the user has answered the question the lilypad will have different lighting effects
+* Determine the purpose of the Lilypad: after the user has answered the question the lilypad will have different lighting effects
+
 ### Week 8
-The group did a presentation in the class and got some feedback.
-* How is the project to socialize with?
-* Why do people go to the museum to play with the project?
+* The group did a presentation in the class and got some feedback.
+1. How is the project to socialize with?
+1. Why do people go to the museum to play with the project?
 * Find [M5Stack Core2 ESP32 IoT Development Kit](https://shop.m5stack.com/collections/stack-series/products/m5stack-core2-esp32-iot-development-kit) for our project
+* Re-design the "social" concept in the team
 
 ### Week 9
-
-
+* Harry did a storyboard for team 
+* Determining the availability of the M5 pad for interviews
 
 ### Mid-break
 * The group buy an M5 Pad
@@ -25,7 +27,7 @@ The group did a presentation in the class and got some feedback.
 
 
 ### Week 10
-In week 10, we did a presentation for our mockup, including 
+We did a presentation for our mockup, including 
 * appearance of mockup
 * interaction between users
 * sound effects
