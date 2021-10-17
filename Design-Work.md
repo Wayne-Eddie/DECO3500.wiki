@@ -19,9 +19,19 @@ Prototype created by Jessie, Wendy and Kelli
 ## First Step (Jessie)
 The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur.
 
-<img width="372" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
+<img width="200" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
 
 ## Second Step (Wendy)
+point：遇上一步不同的是增强了social的概念
+
+* 两个用户的游戏
+* 回答问题
+* 通过阅读板子上的信息寻找答案
+* 两个人同时答对才可以进入下一题
+* 找人用GPS
+
+
+
 
 More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf)
 
