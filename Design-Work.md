@@ -1,4 +1,19 @@
 # Prototype
+**_focus on:_**
+
+**_Conference poster & Promotional Material: link to this up front so we see it first;_**
+
+**_• Link to the prototype, and instructions for how to deploy and use it, including any login credentials;_**
+
+**_• Summary: what is the problem/opportunity space and how did you address it?_**
+
+**_• Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory._**
+
+**_• Include a list of who did what in the project._**
+
+**_• Aim for no more than 1,000 words plus images. References not included in count._**
+
+
 ## First Step (Jessie)
 The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur.
 
