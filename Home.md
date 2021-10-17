@@ -1,4 +1,4 @@
-Welcome to the DECO3500 wiki!
+Welcome to the DECO3500 team Violet wiki!
 
 # Introduction
 Traditional browsed-experience have been implemented in the museum over the past decades across the world.  The museums are always responsible for preserving the static objects and educating people, whether the objects are cultural heritages or artworks.
