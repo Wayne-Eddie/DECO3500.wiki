@@ -15,14 +15,17 @@ This project will explore this domain through five sections:
 
 # Team Member
 ## Designer
-Jiaxin Li (Jessie)，Shuying Wang (Wendy) and Zhanmei Zhao (Kelli)
+* Jiaxin Li (Jessie)_45479652
+* Shuying Wang (Wendy)_44578099
+* Zhanmei Zhao (Kelli)_46155962
 
 ## Coder
-Fanju Meng (Eddie), Zhaowei Zhang (Iris)
+* Fanju Meng (Eddie)_45728314
+* Zhaowei Zhang (Iris)_45562385
 
 ## Storyboard painter
 
-Hyeun Tay Song (Harry)
+* Hyeun Tay Song (Harry)_45316980
 
 
 
