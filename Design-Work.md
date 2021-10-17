@@ -35,13 +35,17 @@ Items require at least two people to participate, when two people have answered 
 
 Unfortunately, the project was not able to implement the "map" function in the end, as it required additional pads connect with M5.
 
-Prototype
+# Prototype
+Screen Design
 
 <img width="500" alt="prototype_1" src="https://user-images.githubusercontent.com/90500528/137616557-94971712-0c8e-4fc5-88a0-18fa727da80c.png">
 
-Prototype interaciton
+Interaction Design
+
+<img width="500" alt="prototype_2" src="https://user-images.githubusercontent.com/90500528/137616570-07f2597e-7f62-4e2e-b4b8-572ad0305992.png">
 
 
+> > > 
 
 There is the prototype in [Figma](https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2)
 
