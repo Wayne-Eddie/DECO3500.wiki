@@ -24,6 +24,7 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf)
 
 ## Final Idea (Kelli)
+The user survey showed that the participants were very interested in our design. However, from the feedback in the previous step, we learned that the users would like to have correct and incorrect feedback sounds or added vibrations when answering questions. We also wanted to get surprising feedback (e.g. animations) on the final part. Designers and coders discussed this feedback and decided that it could be implemented. In M5 the coder explored the research to complete the feedback with good results.
 
 Based on the first and second steps, also after user testing, we decided to add more effects to our project. For example, we find different audio (dinosaur calls and prompts to answer questions). 
 * [Dinosaur Call](https://user-images.githubusercontent.com/90500528/137240248-155329bb-cc1d-4d20-a45a-42bbda6dcb27.mp4)
@@ -31,6 +32,8 @@ Based on the first and second steps, also after user testing, we decided to add 
 * [Sound Right]( https://user-images.githubusercontent.com/90500528/137241634-dd44dc3e-ffbd-48a7-b647-40bb09c24574.mp4)
 
 Items require at least two people to participate, when two people have answered correctly at the same time, they can proceed to the next question, otherwise, it will remain on one page until both of them answer the correct answer.
+
+Unfortunately, the project was not able to implement the "map" function in the end, as it required additional pads connect with M5.
 
 
 There is the prototype in [Figma](https://www.figma.com/file/SnvUAXHC2ClJoJZ6ikoatt/3500-mockup?node-id=1%3A2)
