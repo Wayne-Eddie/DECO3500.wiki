@@ -15,8 +15,8 @@ Design work created by Jessie, Wendy and Kelli
 **_• Aim for no more than 1,000 words plus images. References not included in count._**
 
 
-## First Step (Jessie)
-### Problem space
+# First Step (Jessie)
+## Problem space
 * Most visitors do not have experience with the related background, such as the growth and living environment of dinosaurs.
 * Most of the visitors did not leave a deep impression on a certain exhibit in the museum after the visit.
 * Some visitors will think that spending time in the museum is boring.
@@ -27,7 +27,7 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 <img width="200" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
 
 
-### Purpose
+## Purpose
 * rendering the participants have an enjoyable experiment in the museum
 * providing an opportunity for participates to learn with the dinosaur history
 ### Feedback and improvement
@@ -35,7 +35,7 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 * Although this exhibit is displayed in the museum, it does not highlight the significance of being placed in the museum. It is better to highlight the benefits of being placed in the museum.
 * Waiting for 10 minutes will make the participants feel bored. The incubation time should be shortened, or during this time, the participants should be engaged in some interesting activities.
 
-## Second Step (Wendy)
+# Second Step (Wendy)
 point：遇上一步不同的是增强了social的概念
 
 * 两个用户的游戏
@@ -49,12 +49,12 @@ point：遇上一步不同的是增强了social的概念
 
 More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf)
 
-## Final Idea (Kelli)
+# Final Idea (Kelli)
 
-### Problem Space
+## Problem Space
 Users could not receive any feedback when they give the wrong answer or correct. 
 
-### Feedback and improvement
+## Feedback and improvement
 The user survey showed that the participants were very interested in our design, but we still have some feedbacks:
 * Users would like to have correct and incorrect feedback sounds or added vibrations when answering questions
 * Users want to have surprising feedback (e.g. animations) on the final part
@@ -92,7 +92,7 @@ youtube link
 # Further design
 In the following implementation issues, we will consider using GPS on the device, which can realize the real-time positioning function of multiple users in the museum. At present, this function has not been fully realized due to time constraints, so we will consider this issue in product realization.
 
-In order to stimulate children's interest in using this device, we will consider adding a variety of small games such as puzzles in the incubation process in the later design. This type of game not only increases the interest of the player in visiting the museum, but also makes children have a deeper impression
+In order to stimulate children's interest in using this device, we will consider adding a variety of small games such as puzzles in the incubation process in the later design. This type of game not only increases the interest of the player in visiting the museum but also makes children have a deeper impression
 
 
 # More Details
