@@ -12,6 +12,8 @@ This project will explore this domain through five sections:
 * Design the prototype.
 * Evaluate the prototype.
 
+More details in [domain research](https://github.com/Wayne-Eddie/DECO3500/files/7361629/domain.research.pdf)
+
 
 # Team Member
 ## Designer
