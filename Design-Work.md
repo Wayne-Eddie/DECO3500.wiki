@@ -1,4 +1,4 @@
-Design work created by Jessie, Wendy and Kelli
+_Design work created by Jessie, Wendy and Kelli_
 
 **_focus on:_**
 
