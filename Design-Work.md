@@ -1,5 +1,4 @@
-# Prototype
-Prototype created by Jessie, Wendy and Kelli
+Design work created by Jessie, Wendy and Kelli
 
 **_focus on:_**
 
