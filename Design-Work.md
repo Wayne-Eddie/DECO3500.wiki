@@ -82,8 +82,10 @@ There is the prototype in [Figma](https://www.figma.com/file/SnvUAXHC2ClJoJZ6iko
 youtube link
 
 
+# Further design
+In the following implementation issues, we will consider using GPS on the device, which can realize the real-time positioning function of multiple users in the museum. At present, this function has not been fully realized due to time constraints, so we will consider this issue in product realization.
 
-
+In order to stimulate children's interest in using this device, we will consider adding a variety of small games such as puzzles in the incubation process in the later design. This type of game not only increases the interest of the player in visiting the museum, but also makes children have a deeper impression
 
 
 # More Details
