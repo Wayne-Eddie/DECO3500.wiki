@@ -7,8 +7,8 @@ _**focus on: [Link to the prototype!!! pic is enough, coz designers put the Figm
 _**Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.**_
 
 
-# Interaction
+# Interaction (Eddie)
 could use storyboard screenshot---explain in sample---put the miro link(if u have more details)
-# User testing
+# User testing (Iris)
 summary and explain in sample way---put the miro link(if u have more details)
 
