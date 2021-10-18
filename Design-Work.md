@@ -18,12 +18,12 @@ Prototype created by Jessie, Wendy and Kelli
 
 ## First Step (Jessie)
 ### Problem space
-* Most vistors do not have the experience with the related background,such as the growth and living environment of dinosaurs.
+* Most visitors do not have experience with the related background, such as the growth and living environment of dinosaurs.
 * Most of the visitors did not leave a deep impression on a certain exhibit in the museum after the visit.
 * Some visitors will think that spending time in the museum is boring.
 
 ### First design process
-The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur.
+The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur. The dinosaur eggs can start to be hatched when the first visitor gets close to the dinosaur egg, and the dinosaur egg incubation process will reduce 1 min every 10 visitors get near to the egg. (The maximum reduction time is 45 min)
 
 <img width="200" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
 
