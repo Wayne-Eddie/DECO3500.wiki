@@ -7,7 +7,7 @@ Lilypad will stick on the dinosaur egg, When two users finished the question at 
 
 M5 pad is the main social work in the project. To ensure the idea of "social", both users must get the question right before the next question can be played, if one of them gets it wrong, the user can "communicate" to complete the question. In addition, in order to enhance the "social" purpose, a "user finder" condition was set at the beginning of the project. The user must choose a teammate to start enjoying the project, otherwise, it will not be possible.
 
-<img width="731" alt="social" src="https://user-images.githubusercontent.com/90500528/137925378-0310604f-fcf8-4c57-8887-ebb3462c2e42.png">
+<img width="300" alt="social" src="https://user-images.githubusercontent.com/90500528/137925378-0310604f-fcf8-4c57-8887-ebb3462c2e42.png">
 
 Figure: Social page
 
