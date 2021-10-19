@@ -16,7 +16,7 @@ This project will explore through five sections:
 * Target Audience: Youth (maybe all the visitors)
 * Activity: Dinosaur Egg Incubation
 
-More details in [domain research](https://github.com/Wayne-Eddie/DECO3500/files/7361629/domain.research.pdf) (P.S.this is the first time we thinking about the project, then we doing brainstorming in **Design Work**.)
+More details in [domain research](https://miro.com/app/board/o9J_l0zF0BE=/?moveToWidget=3074457363016777074&cot=14) (P.S.this is the first time we thinking about the project, then we doing brainstorming in **Design Work**.)
 
 
 # Team Member
