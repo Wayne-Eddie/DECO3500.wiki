@@ -15,13 +15,24 @@ Figure: Social page
 ## Programming 
 M5Stack
 
-<img width="300" alt="M5Stack_1" src="https://user-images.githubusercontent.com/57164324/137929377-1121c28b-8b04-427b-880c-3510529b3cc8.png">
+<img width="300" alt="M5Stack_1" src="https://user-images.githubusercontent.com/57164324/137933061-dfe04e4f-fb4e-47e3-8d4c-dbfd6bc9afd0.png">
+
+<img width="300" alt="M5Stack_2" src="https://user-images.githubusercontent.com/57164324/137933203-b71c9a04-3f3b-4ad2-876e-f9ea1db4dcb3.png">
+
+<img width="300" alt="M5Stack_3" src="https://user-images.githubusercontent.com/57164324/137933399-47fe798c-e1f6-40df-a913-690f1935ae53.png">
+
+<img width="300" alt="M5Stack_4" src="https://user-images.githubusercontent.com/57164324/137933519-f4803d87-48f7-476d-88f8-ab83d3fae178.png">
 
 
-
+***
 
 Lilypad
 
+<img width="300" alt="Lilypad_1" src="https://user-images.githubusercontent.com/57164324/137931433-51c99500-8cf1-4dde-ac9b-909d6c9e792a.png">
+
+<img width="350" alt="Lilypad_2" src="https://user-images.githubusercontent.com/57164324/137931505-cf9a5dde-88cd-4099-a308-0eaa251f4a45.png">
+
+<img width="480" alt="Lilypad_3" src="https://user-images.githubusercontent.com/57164324/137931617-08cfee72-778e-4627-8f8f-7e5d8d96e98b.png">
 
 
 # User testing (Iris)
