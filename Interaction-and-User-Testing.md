@@ -13,8 +13,11 @@ Figure: Social page
 
 
 ## Programming 
-M5Stack
+
 <img width="300" alt="M5Stack_1" src="https://user-images.githubusercontent.com/57164324/137929377-1121c28b-8b04-427b-880c-3510529b3cc8.png">
+
+Figure: M5Stack
+
 
 Lilypad
 
