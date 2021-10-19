@@ -16,7 +16,7 @@ _This page including tasks completed or to be completed each week._
 * Re-design the "social" concept in the team
 
 ### Week 9
-* Harry did a storyboard for team 
+* Harry did a [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf) for team 
 * Determining the availability of the M5 pad for interviews
 
 ### Mid-break
