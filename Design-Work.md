@@ -54,22 +54,14 @@ More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/734259
 # Final Idea (Kelli)
 
 ## Problem Space
-Users could not receive any feedback when they give the wrong answer or correct. 
+Users had questions about our buttons and, as there was no GPS system in place, they did not quickly understand why the event required two people to participate. In addition, users could not receive any feedback when they give the wrong answer or correct. 
 
 ## Feedback and improvement
-The user survey showed that the participants were very interested in our design, but we still have some feedbacks:
+The user survey showed that the participants were interested in our design, but we still have some feedbacks:
+* More information tells users to need to have another team member to start the activity. 
 * Users would like to have correct and incorrect feedback sounds or added vibrations when answering questions
 * Users want to have surprising feedback (e.g. animations) on the final part
 
-
-Designers and coders discussed this feedback and decided that it could be implemented. In M5 the coder explored the research to complete the feedback with good results. Based on the first and second steps, also after user testing, we decided to add more effects to our project. For example, we find different audio (dinosaur calls and prompts to answer questions). 
-* [Dinosaur Call](https://user-images.githubusercontent.com/90500528/137240248-155329bb-cc1d-4d20-a45a-42bbda6dcb27.mp4)
-* [Sound Error]( https://user-images.githubusercontent.com/90500528/137241523-21319e71-2073-4e49-9fdf-0a4383d2f460.mp4)
-* [Sound Right]( https://user-images.githubusercontent.com/90500528/137241634-dd44dc3e-ffbd-48a7-b647-40bb09c24574.mp4)
-
-Items require at least two people to participate, when two people have answered correctly at the same time, they can proceed to the next question, otherwise, it will remain on one page until both of them answer the correct answer.
-
-Unfortunately, the project was not able to implement the "map" function（GPS） in the end, as it required additional pads connect with M5.
 
 # Prototype
 Screen Design
@@ -92,9 +84,14 @@ youtube link
 
 
 # Further design
-In the following implementation issues, we will consider using GPS on the device, which can realize the real-time positioning function of multiple users in the museum. At present, this function has not been fully realized due to time constraints, so we will consider this issue in product realization.
+In order to stimulate children's interest in using this device, we will consider adding a variety of small games such as puzzles in the incubation process in the later design. This type of game not only increases the interest of the player in visiting the museum but also makes children have a deeper impression.
 
-In order to stimulate children's interest in using this device, we will consider adding a variety of small games such as puzzles in the incubation process in the later design. This type of game not only increases the interest of the player in visiting the museum but also makes children have a deeper impression
+If we have the opportunity to explore our project further in the future, we will add sound effects to the project to achieve a more immersive experience. For example, we find different audio (dinosaur calls and prompts to answer questions). 
+* [Dinosaur Call](https://user-images.githubusercontent.com/90500528/137240248-155329bb-cc1d-4d20-a45a-42bbda6dcb27.mp4)
+* [Sound Error]( https://user-images.githubusercontent.com/90500528/137241523-21319e71-2073-4e49-9fdf-0a4383d2f460.mp4)
+* [Sound Right]( https://user-images.githubusercontent.com/90500528/137241634-dd44dc3e-ffbd-48a7-b647-40bb09c24574.mp4)
+
+Items require at least two people to participate, when two people have answered correctly at the same time, they can proceed to the next question, otherwise, it will remain on one page until both of them answer the correct answer.
 
 
 # More Details
