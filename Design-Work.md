@@ -38,6 +38,19 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 * Waiting for 10 minutes will make the participants feel bored. The incubation time should be shortened, or during this time, the participants should be engaged in some interesting activities.
 
 # Second Step (Wendy)
+
+### Problem space
+- In the previous idea, it was found that the social aspect was not effectively implemented and addressed.
+- The secondary aim of increasing the interest of the museum was also not well integrated with the needs of the project.
+
+### Second design process
+
+### Purpose
+- Allowing the user to use the item to enhance the fun of the experience. Enables them to participate more enjoyably in playing fun interactive games in social.
+- Building on the original project, the project allows users to learn about the dinosaur theme and history in the Nature Museum in a more interesting and innovative way.
+
+### Feedback and improvement
+
 point：遇上一步不同的是增强了social的概念
 
 * 两个用户的游戏
