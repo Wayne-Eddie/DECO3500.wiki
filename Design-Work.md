@@ -45,6 +45,8 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 
 ### Second design process
 In order to increase the social functionality of the project, mobile devices that can interact with each other were used to improve the problem. Each user holds a unique mobile device when entering the museum, and when it is time to interact with the egg, the user can activate the device. The device alerts the user to the fact that the project requires two people to work together and the user is able to locate another user who is participating with them via the GPS system on the device. Both devices will alert the user when the two people are within 3 meters of each other. The user has to answer the questions on the device together (the questions are taken from the dinosaur facts in the museum's exhibition halls) and the users have to work together to find the answers, with both people getting the right answer before they can move on to the next question.
+
+
 <img width="808" alt="屏幕快照 2021-10-20 下午11 21 29" src="https://user-images.githubusercontent.com/88033083/138101183-37c9e553-6e37-46a7-8e35-1deb4630ad3d.png">
 
 ### Purpose
@@ -103,6 +105,8 @@ Items require at least two people to participate, when two people have answered 
 # Mockup
 Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
+
+<img width="300" alt="vodeo" src="https://user-images.githubusercontent.com/90500528/138102194-d1855d33-a56d-47f6-ac81-5330329d2cd8.png">
 
 # More Details
 You can find more project details in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
