@@ -3,7 +3,7 @@ _Eddie and Iris have done programming(interaction) and user testing._
 # Interaction (Eddie)
 We have two main pads for our projects: Lilypad and M5Stack Core2 ESP32 IoT Development Kit. Lilypad focuses on dinosaur eggs and human socialization, while M5 is human-to-human socialization.
 ## Effect
-Lilypad will stick on the dinosaur egg, When two users finished the question at the same time, Lilypad will emit light to prompt the user to complete the answer. There are three different colours we designed, they are red, blue and green. Every time people get a question right, the lights will be lit up, and also as the lights get faster and faster, they eventually turn colourful.
+Lilypad will stick on the dinosaur egg, when two users finished the question at the same time, Lilypad will emit light to prompt the user to complete the answer. There are three different colours we designed, they are red, blue and green. Every time people get a question right, the lights will be lit up, and also as the lights get faster and faster, they eventually turn colourful.
 
 M5 pad is the main social work in the project. To ensure the idea of "social", both users must get the question right before the next question can be played, if one of them gets it wrong, the user can "communicate" to complete the question. In addition, in order to enhance the "social" purpose, a "user finder" condition was set at the beginning of the project. The user must choose a teammate to start enjoying the project, otherwise, it will not be possible.
 
