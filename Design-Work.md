@@ -101,7 +101,7 @@ If we have the opportunity to explore our project further in the future, we will
 Items require at least two people to participate, when two people have answered correctly at the same time, they can proceed to the next question, otherwise, it will remain on one page until both of them answer the correct answer.
 
 # Mockup
-Enjoy the [video](https://youtu.be/X_dam_NI9pQ)
+Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
 
 # More Details
