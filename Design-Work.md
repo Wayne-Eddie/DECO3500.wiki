@@ -1,20 +1,5 @@
 _Design work created by Jessie, Wendy and Kelli_
 
-**_focus on:_**
-
-**_Conference poster & Promotional Material: link to this up front so we see it first;_**
-
-**_• Link to the prototype, and instructions for how to deploy and use it, including any login credentials;_**
-
-**_• Summary: what is the problem/opportunity space and how did you address it?_**
-
-**_• Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory._**
-
-**_• Include a list of who did what in the project._**
-
-**_• Aim for no more than 1,000 words plus images. References not included in count._**
-
-
 # First Step
 ### Problem space
 * Most visitors do not have experience with the related background, such as the growth and living environment of dinosaurs.
