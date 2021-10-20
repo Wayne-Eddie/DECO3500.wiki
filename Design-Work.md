@@ -50,6 +50,9 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 - Building on the original project, the project allows users to learn about the dinosaur theme and history in the Nature Museum in a more interesting and innovative way.
 
 ### Feedback and improvement
+- Socially fulfilling the purpose of getting users to communicate.
+- The aim was to allow users to interact with the museum exhibition and to learn about dinosaurs in the process of communication.
+- The implementation of the project was not completed with a GPS system set up, leaving users confused in their use.
 
 point：遇上一步不同的是增强了social的概念
 
