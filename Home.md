@@ -29,7 +29,7 @@ More details in [domain research](https://miro.com/app/board/o9J_l0zF0BE=/?moveT
 * Fanju Meng (Eddie)_45728314
 * Zhaowei Zhang (Iris)_45562385
 
-## Storyboard painter
+## Storyboard painter and poster designer
 * Hyeun Tay Song (Harry)_45316980
 
 
