@@ -1,6 +1,6 @@
 _Eddie and Iris have done programming(interaction) and user testing._
 
-# Interaction (Eddie)
+# Interaction
 We have two main pads for our projects: Lilypad and M5Stack Core2 ESP32 IoT Development Kit. Lilypad focuses on dinosaur eggs and human socialization, while M5 is human-to-human socialization.
 ## Effect
 Lilypad will stick on the dinosaur egg, when two users finished the question at the same time, Lilypad will emit light to prompt the user to complete the answer. There are three different colours we designed, they are red, blue and green. Every time people get a question right, the lights will be lit up, and also as the lights get faster and faster, they eventually turn colourful.
@@ -35,7 +35,7 @@ Lilypad
 <img width="480" alt="Lilypad_3" src="https://user-images.githubusercontent.com/57164324/137931617-08cfee72-778e-4627-8f8f-7e5d8d96e98b.png">
 
 
-# User testing (Iris)
+# User testing
 
 We choose the walkthrough approach to allow users to participate in the entire interaction process, which simulates the actual museum experience. After that, we prefer to use interviews to figure out users' thoughts of the whole interaction. There are the interview questions:
 * Q1: What was your first impression of this interactive mode?
