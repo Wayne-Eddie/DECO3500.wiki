@@ -44,6 +44,8 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 - The secondary aim of increasing the interest of the museum was also not well integrated with the needs of the project.
 
 ### Second design process
+To increase the social functionality of the project, mobile devices that can interact with each other were used to improve the problem. Each user holds a unique mobile device when entering the museum, and when it is time to interact with the egg, the user can activate the device. The device alerts the user to the fact that the project requires two people to work together and the user is able to locate another user who is participating with them via the GPS system on the device. Both devices will alert the user when the two people are within 3 meters of each other. The user has to answer the questions on the device together (the questions are taken from the dinosaur facts in the museum's exhibition halls) and the users have to work together to find the answers, with both people getting the right answer before they can move on to the next question.
+<img width="808" alt="屏幕快照 2021-10-20 下午11 21 29" src="https://user-images.githubusercontent.com/88033083/138101183-37c9e553-6e37-46a7-8e35-1deb4630ad3d.png">
 
 ### Purpose
 - Allowing the user to use the item to enhance the fun of the experience. Enables them to participate more enjoyably in playing fun interactive games in social.
@@ -52,17 +54,7 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 ### Feedback and improvement
 - Socially fulfilling the purpose of getting users to communicate.
 - The aim was to allow users to interact with the museum exhibition and to learn about dinosaurs in the process of communication.
-- The implementation of the project was not completed with a GPS system set up, leaving users confused in their use.
-
-point：遇上一步不同的是增强了social的概念
-
-* 两个用户的游戏
-* 回答问题
-* 通过阅读板子上的信息寻找答案
-* 两个人同时答对才可以进入下一题
-* 找人用GPS
-
-
+- The implementation of the project was not completed with a GPS system set up, leaving users confused about their use.
 
 
 More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf)
