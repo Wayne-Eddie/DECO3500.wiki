@@ -92,8 +92,7 @@ There is the prototype in [Figma](https://www.figma.com/file/SnvUAXHC2ClJoJZ6iko
 
 
 
-# Mockup
-youtube link
+
 
 
 # Further design
@@ -106,6 +105,10 @@ If we have the opportunity to explore our project further in the future, we will
 
 Items require at least two people to participate, when two people have answered correctly at the same time, they can proceed to the next question, otherwise, it will remain on one page until both of them answer the correct answer.
 
+# Mockup
+Enjoy the [video](https://youtu.be/X_dam_NI9pQ)
+
 
 # More Details
 You can find more project details in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
+
