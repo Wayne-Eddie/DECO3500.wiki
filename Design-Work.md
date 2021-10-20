@@ -15,29 +15,29 @@ _Design work created by Jessie, Wendy and Kelli_
 **_• Aim for no more than 1,000 words plus images. References not included in count._**
 
 
-# First Step (Jessie)
-## Problem space
+# First Step
+### Problem space
 * Most visitors do not have experience with the related background, such as the growth and living environment of dinosaurs.
 * Most of the visitors did not leave a deep impression on a certain exhibit in the museum after the visit.
 * Some visitors will think that spending time in the museum is boring.
 
-## First design process
+### First design process
 The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur. The dinosaur eggs can start to be hatched when the first visitor gets close to the dinosaur egg, and the dinosaur egg incubation process will reduce 1 min every 10 visitors get near to the egg. (The maximum reduction time is 45 min)
 
 <img width="200" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
 
 
-## Purpose
+### Purpose
 * rendering the participants have an enjoyable experiment in the museum
 * providing an opportunity for participates to learn with the dinosaur history
 
 
-## Feedback and improvement
+### Feedback and improvement
 * The interaction model lake the communication between the different users.
 * Although this exhibit is displayed in the museum, it does not highlight the significance of being placed in the museum. It is better to highlight the benefits of being placed in the museum.
 * Waiting for 10 minutes will make the participants feel bored. The incubation time should be shortened, or during this time, the participants should be engaged in some interesting activities.
 
-# Second Step (Wendy)
+# Second Step 
 
 ### Problem space
 - In the previous idea, it was found that the social aspect was not effectively implemented and addressed.
@@ -64,12 +64,12 @@ point：遇上一步不同的是增强了social的概念
 
 More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/7342592/Hatching.Egg.pdf)
 
-# Final Idea (Kelli)
+# Final Idea 
 
-## Problem Space
+### Problem Space
 Users had questions about our buttons and, as there was no GPS system in place, they did not quickly understand why the event required two people to participate. In addition, users could not receive any feedback when they give the wrong answer or correct. 
 
-## Feedback and improvement
+### Feedback and improvement
 The user survey showed that the participants were interested in our design, but we still have some feedbacks:
 * More information tells users to need to have another team member to start the activity. 
 * Users would like to have correct and incorrect feedback sounds or added vibrations when answering questions
