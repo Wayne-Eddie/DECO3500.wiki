@@ -60,3 +60,16 @@ There are also some areas to improve:
 
 In the future design, we consider adding prompts to help users understand the various states of their companions. In addition, they suggest that adding time constraints and difficulty options could make the answering process more exciting. Multilingual mode allows people from different cultural backgrounds to participate together. Moreover, instead of text-only descriptions, they want to gain knowledge from videos. Since only text descriptions were provided for this test, we considered adding more presentation methods in subsequent designs.
 
+
+## Think Aloud Pluralistic Walkthrough User Testing
+### Brief Description
+Testers were asked to participate in a recreation of the use case of our prototype. A room was created where users would act as if it was a mini museum with 2 displays of dinosaurs and information about them. The testers would then go through the process of participating in our solution and talk out loud throughout the entire process. This was specifically done, so that we can analyse if testers hesitated at any moment whilst using the interface. Observers would note when they hesitated and after the testers completed the simulation the overseers would ask why they hesitated in certain parts of the simulation which they noted down. 
+
+### Insights
+The following feedback and insights were gained throughout the user testing of think aloud process:
+
+- Sometimes partners would take a significantly long time to answer the question the other partner would be unsure what to do during this waiting time. To combat this issue, it was suggested by a tester for a time constraint to be applied so the other team mate is pondering over a long time and unsure what to do.
+
+- Users sometimes hesitated between either using the buttons or the touch screen
+
+- Some instructions were not clear enough in regards to what to do next, thus users hesitated before taking the next step. Clearer instruction were included to make the process more seamless. 
