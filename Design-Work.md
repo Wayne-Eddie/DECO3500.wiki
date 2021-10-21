@@ -108,8 +108,19 @@ Items require at least two people to participate, when two people have answered 
 # Mockup
 Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
-
 <img width="500" alt="vodeo" src="https://user-images.githubusercontent.com/90500528/138102194-d1855d33-a56d-47f6-ac81-5330329d2cd8.png">
+
+**Dinosaur egg**
+
+<img width="413" alt="egg" src="https://user-images.githubusercontent.com/88032619/138371306-262d2dc0-d982-4140-a9dd-f74e0a0b0bbd.png">
+
+**M5**
+
+![IMG_6713](https://user-images.githubusercontent.com/88032619/138371067-1ef82b28-bf3d-467c-8c32-099354390ce6.PNG)
+
+**Lilypad**
+
+![IMG_6712](https://user-images.githubusercontent.com/88032619/138370793-390a7c74-d8c0-4b78-b4f6-13a08de10562.PNG)
 
 Within the following link contains, more material a part of the exhibition and key information in regards to the design process throughout the semester. The design process document, discusses the design process which was taken place throughout the semester. The how to play document is for the visitors to read and understand how to utilise our product. 
 The content can be accessed here: https://drive.google.com/drive/folders/1iqg2omNFxINbnm3haXqGmrpOzWxOq-Y1?usp=sharing
