@@ -104,6 +104,10 @@ Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
 <img width="500" alt="vodeo" src="https://user-images.githubusercontent.com/90500528/138102194-d1855d33-a56d-47f6-ac81-5330329d2cd8.png">
 
+Within the following link contains, more material a part of the exhibition and key information in regards to the design process throughout the semester. The design process document, discusses the design process which was taken place throughout the semester. The how to play document is for the visitors to read and understand how to utilise our product. 
+The content can be accessed here: https://drive.google.com/drive/folders/1iqg2omNFxINbnm3haXqGmrpOzWxOq-Y1?usp=sharing
+
+
 # More Details
 You can find more project details in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
 
