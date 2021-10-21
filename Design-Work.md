@@ -4,7 +4,8 @@ _Research, implementation, testing done by Harry_
 
 # Specific Details
 Throughout the wiki, only specific and critical elements of the design were documented.
-However, for a more in-depth documentation of design and work (including storyboard please see the Miro board the team utilised for day-t-day activities and research (https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
+
+However, for a more in-depth documentation of design and work in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
 
 # First Step
 ### Problem space
