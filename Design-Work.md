@@ -1,4 +1,5 @@
 _Design work created by Jessie, Wendy and Kelli_
+_Research, implementation, testing done by Harry_
 
 # First Step
 ### Problem space
