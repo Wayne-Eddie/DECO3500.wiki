@@ -1,5 +1,10 @@
 _Design work created by Jessie, Wendy and Kelli_
+
 _Research, implementation, testing done by Harry_
+
+# Specific Details
+Throughout the wiki, only specific and critical elements of the design were documented.
+However, for a more in-depth documentation of design and work (including storyboard please see the Miro board the team utilised for day-t-day activities and research (https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
 
 # First Step
 ### Problem space
@@ -109,6 +114,4 @@ Within the following link contains, more material a part of the exhibition and k
 The content can be accessed here: https://drive.google.com/drive/folders/1iqg2omNFxINbnm3haXqGmrpOzWxOq-Y1?usp=sharing
 
 
-# More Details
-You can find more project details in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
 
