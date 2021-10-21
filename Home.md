@@ -16,7 +16,7 @@ This project will explore through five sections:
 * Target Audience: Youth (maybe all the visitors)
 * Activity: Dinosaur Egg Incubation
 
-More details in [domain research](https://miro.com/app/board/o9J_l0zF0BE=/?moveToWidget=3074457363016777074&cot=14) (P.S.this is the first time we thinking about the project, then we doing brainstorming in **Design Work**.)
+More details in [domain research](https://miro.com/app/board/o9J_l0zF0BE=/?moveToWidget=3074457363016777074&cot=14) (this file contains the initial ideation of the idea about the project prior to forming groups, afterwards brainstorming was conducted which can be found here: **Design Work**.)
 
 
 # Team Member
@@ -24,13 +24,11 @@ More details in [domain research](https://miro.com/app/board/o9J_l0zF0BE=/?moveT
 * Jiaxin Li (Jessie)_45479652
 * Shuying Wang (Wendy)_44578099
 * Zhanmei Zhao (Kelli)_46155962
+* Hyeun Tay Song (Harry)_45316980
 
 ## Coder
 * Fanju Meng (Eddie)_45728314
 * Zhaowei Zhang (Iris)_45562385
-
-## Storyboard painter and poster designer
-* Hyeun Tay Song (Harry)_45316980
 
 
 
