@@ -28,10 +28,16 @@ The first design is based on the Lilypad, which can be regarded as a mobile devi
 - In the previous idea, it was found that the social aspect was not effectively implemented and addressed. A question to be asked for our initial concept was, how can we make our idea social? Does our idea effectively provide a solution to making the museum experience memorable for younger audiences. 
 - The secondary aim of increasing the interest of the museum was also not well integrated with the needs of the project.
 
-### Further Research
+### Further Research & Implementation
 From further research, related works and concepts were discovered which assist in creating a solution for the problem space we explored.
 
-Firstly, 
+Firstly, Antic (2019), suggests that, “creating something that involves multiple people, and not something that you can do alone,” will significantly encourage participants to start conversations with another and thus create social interactions. If this idea can be implemented to our solution, we would be able to direct visitors of museums towards a conversation with one another and thus further promote social interactions with another to complete a certain task. 
+
+Within the prototype, we have taken this insight, and implemented in into our prototype. Specifically, our prototype will require participants to partner up with a stranger. This is via, the add team mate function within the device. The questions to be asked within the device to earn points will also be turn based between the two partners. Therefore, by implementing an aspect of the solution which requires multiple people, it should promote and start social interactions between visitors. 
+
+Secondly, displaying some sort of achievement or progression to the user would allow for people to feel a sense of accomplishment (Antic, 2019). By being able to show achievements or progress can encourage others to join in and interact (Antic, 2019). Therefore, if we can alter our solution to display some sort of progress or achievement towards a task, this can encourage other users to join and interact with them. 
+
+This insight has also been applied within the prototype, as users will earn points by answering questions correctly with their partner. In order to hatch the egg (main objective of the prototype), users will be required to earn a certain amount of points. This point system and achievement of hatching the egg and adding it to the user collection should encourage others to join and interact with each other in regards to who has which dinosaur, partnering up to hatch more eggs and etc. 
 
 ### Second design process
 In order to increase the social functionality of the project, mobile devices that can interact with each other were used to improve the problem. Each user holds a unique mobile device when entering the museum, and when it is time to interact with the egg, the user can activate the device. The device alerts the user to the fact that the project requires two people to work together and the user is able to locate another user who is participating with them via the GPS system on the device. Both devices will alert the user when the two people are within 3 meters of each other. The user has to answer the questions on the device together (the questions are taken from the dinosaur facts in the museum's exhibition halls) and the users have to work together to find the answers, with both people getting the right answer before they can move on to the next question.
