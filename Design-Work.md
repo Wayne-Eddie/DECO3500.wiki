@@ -112,6 +112,8 @@ Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
 Within the following link contains, more material a part of the exhibition and key information in regards to the design process throughout the semester. The design process document, discusses the design process which was taken place throughout the semester. The how to play document is for the visitors to read and understand how to utilise our product. 
 The content can be accessed here: https://drive.google.com/drive/folders/1iqg2omNFxINbnm3haXqGmrpOzWxOq-Y1?usp=sharing
-
+# Poster
+The following link will provide access to all the promotional material utilised for the conference:
+https://drive.google.com/drive/folders/1iqg2omNFxINbnm3haXqGmrpOzWxOq-Y1?usp=sharing
 
 
