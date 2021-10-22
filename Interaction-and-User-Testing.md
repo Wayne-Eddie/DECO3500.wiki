@@ -40,7 +40,7 @@ _We have two different ways to do the user testing: Interview and Walkthough_
 
 _You could find more details of the interview scripts through this link on the [Miro](https://miro.com/app/board/o9J_l0zF0BE=/?moveToWidget=3074457365981144972&cot=14)_
 
-
+## Interview
 > We choose the walkthrough approach to allow users to participate in the entire interaction process, which simulates the actual museum experience. After that, we prefer to use interviews to figure out users' thoughts of the whole interaction. There are the interview questions:
 * Q1: What was your first impression of this interactive mode?
 * Q2: Do you like this way of answering the question (read the description and then find the answer)? Why?
@@ -49,11 +49,11 @@ _You could find more details of the interview scripts through this link on the [
 * Q5: During the answer process, what do you think was your favorite, or least favorite, point in working with others?
 * Q6: Apart from this way. Which way do you prefer to gain knowledge about dinosaurs? Any suggestion?
 
-## Feedback
+### Feedback
 Through user testing, we find that this interactive mode effectively enhances the users' understanding of the exhibits. It is consistent with our aim to improve the museum experience. Users are satisfied with the design of the user interface, including background color, font size, difficulty level, and the like. They also mention that using this device is better than downloading an app on a mobile phone because the latter is time-consuming. Moreover, this device is convenient for children and the elderly. Otherwise, they may not be able to participate in the activity because they probably do not have a smartphone or do not know how to use it. They all agree that this interaction makes it easier for them to remember dinosaur knowledge than simply browsing the description. All of the users like collaborating with others to answer the questions. A user mentions that it makes her more motivated to participate and meet new people, but she also says that users should be able to choose whether to collaborate with others or answer the questions independently. 
 
 
-## Future Design
+### Future Design
 There are also some areas to improve:
 * The map needs to add dragging, zooming in, and out functions to make it easier for users to locate their own and find other people's locations. 
 * Users mention that the waiting time for others to find the correct answer is a bit long, and they would like to see the status of others' answers displayed on the screen. Specifically, they want to know if users choose the wrong answer and try to answer again. 
