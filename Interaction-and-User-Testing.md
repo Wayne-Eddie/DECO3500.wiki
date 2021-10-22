@@ -36,8 +36,12 @@ Lilypad
 
 
 # User testing
+_We have two different ways to do the user testing: Interview and Walkthough_
 
-We choose the walkthrough approach to allow users to participate in the entire interaction process, which simulates the actual museum experience. After that, we prefer to use interviews to figure out users' thoughts of the whole interaction. There are the interview questions:
+_You could find more details of the interview scripts through this link on the [Miro](https://miro.com/app/board/o9J_l0zF0BE=/?moveToWidget=3074457365981144972&cot=14)_
+
+
+> We choose the walkthrough approach to allow users to participate in the entire interaction process, which simulates the actual museum experience. After that, we prefer to use interviews to figure out users' thoughts of the whole interaction. There are the interview questions:
 * Q1: What was your first impression of this interactive mode?
 * Q2: Do you like this way of answering the question (read the description and then find the answer)? Why?
 * Q3: Do you think it can help you learn more about dinosaurs?
@@ -45,11 +49,8 @@ We choose the walkthrough approach to allow users to participate in the entire i
 * Q5: During the answer process, what do you think was your favorite, or least favorite, point in working with others?
 * Q6: Apart from this way. Which way do you prefer to gain knowledge about dinosaurs? Any suggestion?
 
-You could find more details of the interview scripts through this link on the [Miro](https://miro.com/app/board/o9J_l0zF0BE=/?moveToWidget=3074457365981144972&cot=14).
 ## Feedback
 Through user testing, we find that this interactive mode effectively enhances the users' understanding of the exhibits. It is consistent with our aim to improve the museum experience. Users are satisfied with the design of the user interface, including background color, font size, difficulty level, and the like. They also mention that using this device is better than downloading an app on a mobile phone because the latter is time-consuming. Moreover, this device is convenient for children and the elderly. Otherwise, they may not be able to participate in the activity because they probably do not have a smartphone or do not know how to use it. They all agree that this interaction makes it easier for them to remember dinosaur knowledge than simply browsing the description. All of the users like collaborating with others to answer the questions. A user mentions that it makes her more motivated to participate and meet new people, but she also says that users should be able to choose whether to collaborate with others or answer the questions independently. 
-
-
 
 
 ## Future Design
@@ -57,16 +58,13 @@ There are also some areas to improve:
 * The map needs to add dragging, zooming in, and out functions to make it easier for users to locate their own and find other people's locations. 
 * Users mention that the waiting time for others to find the correct answer is a bit long, and they would like to see the status of others' answers displayed on the screen. Specifically, they want to know if users choose the wrong answer and try to answer again. 
 
-
 In the future design, we consider adding prompts to help users understand the various states of their companions. In addition, they suggest that adding time constraints and difficulty options could make the answering process more exciting. Multilingual mode allows people from different cultural backgrounds to participate together. Moreover, instead of text-only descriptions, they want to gain knowledge from videos. Since only text descriptions were provided for this test, we considered adding more presentation methods in subsequent designs.
 
 
-## Think Aloud Pluralistic Walkthrough User Testing
-### Brief Description
-Testers were asked to participate in a recreation of the use case of our prototype. A room was created where users would act as if it was a mini museum with 2 displays of dinosaurs and information about them. The testers would then go through the process of participating in our solution and talk out loud throughout the entire process. This was specifically done, so that we can analyse if testers hesitated at any moment whilst using the interface. Observers would note when they hesitated and after the testers completed the simulation the overseers would ask why they hesitated in certain parts of the simulation which they noted down. 
+## Walkthrough User Testing
+> Testers were asked to participate in a recreation of the use case of our prototype. A room was created where users would act as if it was a mini museum with 2 displays of dinosaurs and information about them. The testers would then go through the process of participating in our solution and talk out loud throughout the entire process. This was specifically done, so that we can analyse if testers hesitated at any moment whilst using the interface. Observers would note when they hesitated and after the testers completed the simulation the overseers would ask why they hesitated in certain parts of the simulation which they noted down.
 
-### Insights
-The following feedback and insights were gained throughout the user testing of think aloud process:
+### Feedback
 
 - Sometimes partners would take a significantly long time to answer the question the other partner would be unsure what to do during this waiting time. To combat this issue, it was suggested by a tester for a time constraint to be applied so the other team mate is pondering over a long time and unsure what to do.
 
