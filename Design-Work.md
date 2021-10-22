@@ -112,7 +112,7 @@ Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
 **Dinosaur egg**
 
-<img width="413" alt="egg" src="https://user-images.githubusercontent.com/88032619/138371306-262d2dc0-d982-4140-a9dd-f74e0a0b0bbd.png">
+<img width="300" alt="egg" src="https://user-images.githubusercontent.com/88032619/138371306-262d2dc0-d982-4140-a9dd-f74e0a0b0bbd.png">
 
 **M5**
 
