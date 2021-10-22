@@ -8,45 +8,45 @@ Throughout the wiki, only specific and critical elements of the design were docu
 However, for a more in-depth documentation of design and work in [Miro](https://miro.com/welcomeonboard/R3hQR25pb3pZZFZtYWZuZGlxQ0JUUDVxN0ttcHF2Y1RBU1JLSnI5TlJGZXpKMnJnYWVpaHBaVmt5SWxTSGc3RnwzMDc0NDU3MzQ5MzQ5MDcxMjEz)
 
 # First Step
-### Problem space
+## Problem space
 * Most visitors do not have experience with the related background, such as the growth and living environment of dinosaurs.
 * Most of the visitors did not leave a deep impression on a certain exhibit in the museum after the visit.
 * Some visitors will think that spending time in the museum is boring.
 
-### First design process
+## First design process
 The first design is based on the Lilypad, which can be regarded as a mobile device for users to wear on their wrist. The dinosaur egg incubation activity shows the whole process based on a fixed time, but this activity allows the participant to accelerate this incubation process. For example, A dinosaur egg incubation usually requires half an hour to finish the whole process, but the process could be down to 10 min when more and more visitors joined. During the process, the user can have communication with other visitors about the dinosaur. The dinosaur eggs can start to be hatched when the first visitor gets close to the dinosaur egg, and the dinosaur egg incubation process will reduce 1 min every 10 visitors get near to the egg. (The maximum reduction time is 45 min)
 
 <img width="300" alt="截屏2021-10-14 上午11 52 50" src="https://user-images.githubusercontent.com/88032619/137237228-69de75bd-dfb9-41d0-a5e0-6760a7f764d3.png">
 
 
-### Purpose
+## Purpose
 * rendering the participants have an enjoyable experiment in the museum
 * providing an opportunity for participates to learn with the dinosaur history
 
 
-### Feedback and improvement
+## Feedback and improvement
 * The interaction model lake the communication between the different users.
 * Although this exhibit is displayed in the museum, it does not highlight the significance of being placed in the museum. It is better to highlight the benefits of being placed in the museum.
 * Waiting for 10 minutes will make the participants feel bored. The incubation time should be shortened, or during this time, the participants should be engaged in some interesting activities.
 
 # Second Step 
 
-### Problem space
+## Problem space
 - In the previous idea, it was found that the social aspect was not effectively implemented and addressed. A question to be asked for our initial concept was, how can we make our idea social? Does our idea effectively provide a solution to making the museum experience memorable for younger audiences. 
 - The secondary aim of increasing the interest of the museum was also not well integrated with the needs of the project.
 
 
-### Second design process
+## Second design process
 In order to increase the social functionality of the project, mobile devices that can interact with each other were used to improve the problem. Each user holds a unique mobile device when entering the museum, and when it is time to interact with the egg, the user can activate the device. The device alerts the user to the fact that the project requires two people to work together and the user is able to locate another user who is participating with them via the GPS system on the device. Both devices will alert the user when the two people are within 3 meters of each other. The user has to answer the questions on the device together (the questions are taken from the dinosaur facts in the museum's exhibition halls) and the users have to work together to find the answers, with both people getting the right answer before they can move on to the next question.
 
 
 <img width="800" alt="屏幕快照 2021-10-20 下午11 21 29" src="https://user-images.githubusercontent.com/88033083/138101183-37c9e553-6e37-46a7-8e35-1deb4630ad3d.png">
 
-### Purpose
+## Purpose
 - Allowing the user to use the item to enhance the fun of the experience. Enables them to participate more enjoyably in playing fun interactive games in social.
 - Building on the original project, the project allows users to learn about the dinosaur theme and history in the Nature Museum in a more interesting and innovative way.
 
-### Feedback and improvement
+## Feedback and improvement
 - Socially fulfilling the purpose of getting users to communicate.
 - The aim was to allow users to interact with the museum exhibition and to learn about dinosaurs in the process of communication.
 - The implementation of the project was not completed with a GPS system set up, leaving users confused about their use.
@@ -56,10 +56,10 @@ More detail in [storyboard](https://github.com/Wayne-Eddie/DECO3500/files/734259
 
 # Final Idea 
 
-### Problem Space
+## Problem Space
 Users had questions about our buttons and, as there was no GPS system in place, they did not quickly understand why the event required two people to participate. In addition, users could not receive any feedback when they give the wrong answer or correct. 
 
-### Feedback and improvement
+## Feedback and improvement
 The user survey showed that the participants were interested in our design, but we still have some feedbacks:
 * More information tells users to need to have another team member to start the activity. 
 * Users would like to have correct and incorrect feedback sounds or added vibrations when answering questions
@@ -122,15 +122,15 @@ Enjoy the [video](https://youtu.be/EO1LIWbxfwU)
 
 <img src="https://user-images.githubusercontent.com/90500528/138377501-b4d4aa87-72d8-4153-ba5a-27e03f0eac9f.png" width="300">
 
-### Further Research & Implementation
-From further research, related works and concepts were discovered which assist in creating a solution for the problem space we explored.
+> ### Further Research & Implementation
+> From further research, related works and concepts were discovered which assist in creating a solution for the problem space we explored.
 
-Firstly, Antic (2019), suggests that, “creating something that involves multiple people, and not something that you can do alone,” will significantly encourage participants to start conversations with another and thus create social interactions. If this idea can be implemented to our solution, we would be able to direct visitors of museums towards a conversation with one another and thus further promote social interactions with another to complete a certain task. 
+> Firstly, Antic (2019), suggests that, “creating something that involves multiple people, and not something that you can do alone,” will significantly encourage participants to start conversations with another and thus create social interactions. If this idea can be implemented to our solution, we would be able to direct visitors of museums towards a conversation with one another and thus further promote social interactions with another to complete a certain task. 
 
-Within the prototype, we have taken this insight, and implemented in into our prototype. Specifically, our prototype will require participants to partner up with a stranger. This is via, the add team mate function within the device. The questions to be asked within the device to earn points will also be turn based between the two partners. Therefore, by implementing an aspect of the solution which requires multiple people, it should promote and start social interactions between visitors. 
+> Within the prototype, we have taken this insight, and implemented in into our prototype. Specifically, our prototype will require participants to partner up with a stranger. This is via, the add team mate function within the device. The questions to be asked within the device to earn points will also be turn based between the two partners. Therefore, by implementing an aspect of the solution which requires multiple people, it should promote and start social interactions between visitors. 
 
-Secondly, displaying some sort of achievement or progression to the user would allow for people to feel a sense of accomplishment (Antic, 2019). By being able to show achievements or progress can encourage others to join in and interact (Antic, 2019). Therefore, if we can alter our solution to display some sort of progress or achievement towards a task, this can encourage other users to join and interact with them. 
+> Secondly, displaying some sort of achievement or progression to the user would allow for people to feel a sense of accomplishment (Antic, 2019). By being able to show achievements or progress can encourage others to join in and interact (Antic, 2019). Therefore, if we can alter our solution to display some sort of progress or achievement towards a task, this can encourage other users to join and interact with them. 
 
-This insight has also been applied within the prototype, as users will earn points by answering questions correctly with their partner. In order to hatch the egg (main objective of the prototype), users will be required to earn a certain amount of points. This point system and achievement of hatching the egg and adding it to the user collection should encourage others to join and interact with each other in regards to who has which dinosaur, partnering up to hatch more eggs and etc. 
+> This insight has also been applied within the prototype, as users will earn points by answering questions correctly with their partner. In order to hatch the egg (main objective of the prototype), users will be required to earn a certain amount of points. This point system and achievement of hatching the egg and adding it to the user collection should encourage others to join and interact with each other in regards to who has which dinosaur, partnering up to hatch more eggs and etc. 
 
 
