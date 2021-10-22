@@ -1,5 +1,7 @@
 _Welcome to the DECO3500 team Violet wiki!_
 
+<img src="https://user-images.githubusercontent.com/90500528/138377454-f41e2ef9-aa2d-4671-9d8c-dce2177c8297.png" width="300">
+
 # Introduction
 Traditional browsed-experience have been implemented in the museum over the past decades across the world.  
 In this time, museums are no longer a single attribute of learning but a place with joy, and the objects are not the only factor that museums put effort into, but the audience is also becoming the new factor, how to attract them is the primary issue. Thus, the challenge that museums are facing is preserving traditional models and combining them with new technologies to offer educational values and enjoyable values simultaneously. This project will focus on promoting the visitor's experience in museums through the new technologies.
